@@ -1071,3 +1071,12 @@
 {"timestamp":"2025-11-04T19:29:49.591762Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/excel_table.xlsx","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
 {"timestamp":"2025-11-04T19:30:19.705901Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/excel_table.xlsx","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
 {"timestamp":"2025-11-04T19:30:49.834447Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/excel_table.xlsx","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-04T19:31:20.363027Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/excel_table.xlsx","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-04T19:31:50.717539Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/excel_table.xlsx","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-04T19:32:21.002344Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/excel_table.xlsx","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-04T19:32:51.193010Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/excel_table.xlsx","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-04T19:33:21.271805Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/excel_table.xlsx","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-04T19:33:51.360309Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/excel_table.xlsx","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-04T19:34:21.725988Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/excel_table.xlsx","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-04T19:34:51.892554Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/excel_table.xlsx","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-04T19:35:21.963387Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/excel_table.xlsx","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
