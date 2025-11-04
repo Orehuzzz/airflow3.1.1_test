@@ -1081,3 +1081,4 @@
 {"timestamp":"2025-11-04T19:34:48.011774Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/dag_retrieve_data.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
 {"timestamp":"2025-11-04T19:35:18.157246Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/dag_retrieve_data.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
 {"timestamp":"2025-11-04T19:35:48.410547Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/dag_retrieve_data.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-04T19:41:51.297458Z","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/dag_retrieve_data.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
